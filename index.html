@@ -1,0 +1,80 @@
+﻿<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Kindbody | Strategic Fertility Funnel</title>
+<meta name='description' content='Kindbody - Fertility Clinic, IVF, Egg Freezing &amp; Complete Conception Care You are using an outdated browser.'/>
+<style>
+:root{--p:#038;--s:#000;--bg:#f6f9fc;--text:#102030;--h:'Georgia','Times New Roman',serif;--b:'Arial','Segoe UI',sans-serif}
+*{box-sizing:border-box}body{margin:0;font-family:var(--b);color:var(--text);background:radial-gradient(circle at 85% -15%, color-mix(in srgb,var(--s) 18%, white), transparent 38%),linear-gradient(180deg,#fff,var(--bg));}
+.container{width:min(1160px,92vw);margin:0 auto}.nav{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08);z-index:9}
+.nav-inner{height:74px;display:flex;align-items:center;justify-content:space-between}.logo{height:38px;max-width:220px;object-fit:contain}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer}.btn-primary{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;box-shadow:0 12px 28px rgba(0,0,0,.14)}
+.hero{padding:40px 0 26px}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:18px;align-items:stretch}
+.h-badge{display:inline-block;padding:7px 12px;border-radius:999px;background:color-mix(in srgb,var(--p) 14%,white);font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--p)}
+h1,h2,h3{font-family:var(--h);line-height:1.08;margin:0 0 12px}h1{font-size:clamp(2.1rem,4vw,3.4rem)}h2{font-size:clamp(1.7rem,2.8vw,2.5rem)}
+.lede{font-size:1.08rem;max-width:60ch;opacity:.95}.hero-img{width:100%;height:250px;border-radius:14px;object-fit:cover;border:1px solid rgba(0,0,0,.08);margin-top:14px}
+.quiz{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:18px;box-shadow:0 14px 34px rgba(10,25,40,.1)}
+.step{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--p)}.bar{height:8px;border-radius:999px;background:rgba(0,0,0,.09);overflow:hidden;margin:10px 0 14px}.bar>div{height:100%;width:0;background:linear-gradient(90deg,var(--p),var(--s));transition:width .2s}
+.opt{width:100%;text-align:left;border:1px solid rgba(0,0,0,.16);background:#fff;border-radius:10px;padding:11px 12px;margin:7px 0;cursor:pointer}.opt:hover{border-color:var(--p);background:color-mix(in srgb,var(--p) 5%,white)}
+.result,.capture{display:none;border:1px solid rgba(0,0,0,.09);border-radius:12px;padding:12px;background:#fcfeff;margin-top:10px}
+input{width:100%;padding:10px;border:1px solid #ccd7e4;border-radius:10px;margin:6px 0}
+.section{padding:50px 0}.alt{background:#fff}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:16px;box-shadow:0 8px 22px rgba(0,0,0,.06)}
+.media{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.media img{width:100%;height:38px;object-fit:contain;filter:grayscale(1) opacity(.8)}
+.cta{padding:56px 0 66px;text-align:center}.footer{padding:20px 0 36px;text-align:center;font-size:13px;opacity:.7}
+@media (max-width:980px){.hero-grid,.grid3,.media{grid-template-columns:1fr}.hero-img{height:220px}.nav-inner{height:66px}.logo{height:32px}}
+</style>
+</head>
+<body>
+<header class='nav'><div class='container nav-inner'><a href='https://kindbody.com' target='_blank' rel='noopener noreferrer'><img class='logo' src='https://kindbody.com/wp-content/uploads/2019/08/CNN-logo-880x660.png' alt='Kindbody logo'/></a><a class='btn btn-primary' href='#quiz'>Take 12-Step Quiz</a></div></header>
+<main>
+<section class='hero'><div class='container hero-grid'>
+<div>
+<span class='h-badge'>New Funnel Build | 2026-03-06</span>
+<h1>Starting IVF was an unknown &amp; confusing journey.</h1><p class='lede'>Kindbody - Fertility Clinic, IVF, Egg Freezing &amp; Complete Conception Care You are using an outdated browser.</p><p class='lede'>Fertility patients seeking clarity on timeline, treatment path, and confidence in provider selection.</p>
+<img class='hero-img' src='https://kindbody.com/wp-content/plugins/instagram-feed-pro/img/placeholder.png' alt='Kindbody hero'/>
+</div>
+<div class='quiz' id='quiz'>
+<h2 style='margin-bottom:6px'>Personalized 12-Step Plan Quiz</h2><p style='margin:0 0 8px'>Answer 12 short questions. Get your result instantly.</p>
+<div class='step' id='step'>Step 1 of 12</div><div class='bar'><div id='bar'></div></div>
+<h3 id='q'></h3><div id='opts'></div>
+<div id='result' class='result'><h3 id='rTitle' style='margin-top:0'></h3><p id='rBody'></p><ul id='rBullets' style='margin:0 0 10px 18px;padding:0'></ul></div>
+<div id='capture' class='capture'><p><strong>Send me my personalized plan + Fertility Readiness Blueprint</strong></p><form onsubmit='event.preventDefault(); alert("Captured. Connect this form to CRM webhook.");'><input required placeholder='First name'/><input required type='email' placeholder='Email'/><button class='btn btn-primary' type='submit'>Get My Plan</button></form></div>
+</div>
+</div></section>
+<section class='section alt'><div class='container'><h2>As Seen In</h2><div class='media'><img src='https://kindbody.com/wp-content/plugins/instagram-feed-pro/img/placeholder.png' alt='brand media' loading='lazy'/><img src='https://kindbody.com/wp-content/uploads/2019/08/CNN-logo-880x660.png' alt='brand media' loading='lazy'/><img src='https://kindbody.com/wp-content/uploads/2020/07/Well-Good-Logo.png' alt='brand media' loading='lazy'/><img src='https://kindbody.com/wp-content/uploads/2018/06/kisspng-cnbc-logo-of-nbc-business.png' alt='brand media' loading='lazy'/><img src='https://kindbody.com/wp-content/uploads/2020/07/Fortune-.png' alt='brand media' loading='lazy'/><img src='https://kindbody.com/wp-content/uploads/2018/06/inc.logo_-1.png' alt='brand media' loading='lazy'/></div></div></section>
+<section class='section'><div class='container'><h2>Problem Agitation</h2><p class='lede'>Most patients are forced to make high-stakes decisions while feeling time pressure, mixed advice, and cost uncertainty. This page filters intent and gives the right next step fast.</p></div></section>
+<section class='section alt'><div class='container'><h2>Solution & Mechanism</h2><p class='lede'>Kindbody - Fertility Clinic, IVF, Egg Freezing &amp; Complete Conception Care You are using an outdated browser.</p><div class='grid3'><div class='card'><strong>Step 1:</strong> Diagnose stage, goals, and constraints.</div><div class='card'><strong>Step 2:</strong> Map the highest-probability next action.</div><div class='card'><strong>Step 3:</strong> Move into consult with a clear plan.</div></div></div></section>
+<section class='section'><div class='container'><h2>Social Proof</h2><div class='grid3'><div class='card'>"width=device-width, initial-scale=1"<br/><br/><strong>- Public quote</strong></div><div class='card'>"kqk8e9yh40957l4mh79siq3w1zb0nd"<br/><br/><strong>- Public quote</strong></div><div class='card'>"WbJEsB5Zwnk-VMFpnPTAvvD9ulcGkEktKX3FPZuaHIU"<br/><br/><strong>- Public quote</strong></div></div></div></section>
+<section class='section alt'><div class='container'><h2>Lead Magnet</h2><div class='card'>Free Fertility Readiness Blueprint: the exact checklist to prepare for your consult and avoid common delays.</div></div></section>
+<section class='section'><div class='container'><h2>Offer / Pricing</h2><div class='card'>Pricing is customized by treatment path. Book a consultation for a tailored estimate.</div></div></section>
+<section class='section alt'><div class='container'><h2>Authority / About</h2><p class='lede'>Kindbody offers fertility assessments, fertility testing, egg freezing, IVF, virtual fertility telemedicine and women&amp;#039;s wellness.</p><div class='grid3'><div class='card'>Please upgrade your browser to improve your experience and security.</div><div class='card'>For Employers The Kindbody patient experience Kindbody can support you in every step of your family-building journey.</div><div class='card'>Meet a few of the wonderful patients who made us a part of theirs.</div></div></div></section>
+<section class='cta'><div class='container'><h2>Ready For Your Next Step?</h2><p class='lede' style='margin:0 auto 16px'>Book a consultation with Kindbody to build your personalized fertility action plan.</p><a class='btn btn-primary' href='https://kindbody.com' target='_blank' rel='noopener noreferrer'>Book / Apply</a></div></section>
+</main>
+<footer class='footer'>Generated from public web data for Kindbody. Verify compliance copy before ad spend.</footer>
+<script>
+const questions = [{"o":["Egg freezing","Start IVF","Second opinion","Exploring options"],"q":"What is your main goal right now?"},{"o":["This month","1-3 months","3-6 months","6+ months"],"q":"How soon do you want to start?"},{"o":["No","IUI only","IVF before","Multiple cycles"],"q":"Have you had prior fertility treatment?"},{"o":["Success rate","Cost clarity","Timeline","Emotional load"],"q":"What is your biggest concern?"},{"o":["Not yet","Basic labs","Comprehensive workup","Extensive prior testing"],"q":"Have you completed fertility testing?"},{"o":["Data-led clinical","Balanced","High-touch concierge","Not sure"],"q":"Preferred care style?"},{"o":["Yes","Maybe","No","Unsure"],"q":"Need donor or third-party options?"},{"o":["Yes, aligned","Yes, still deciding","Solo path","Prefer not to say"],"q":"Planning with a partner?"},{"o":["Critical","Very important","Somewhat","Low priority"],"q":"How important is fast doctor response?"},{"o":["Detailed now","Range + financing","High-level only","Later"],"q":"What budget guidance do you want?"},{"o":["Yes","Somewhat","Prefer in-person","Need advice"],"q":"Open to hybrid telehealth + in-person?"},{"o":["Yes this week","Yes this month","Need more info","Not ready"],"q":"Ready to book if fit is right?"}];
+const q=document.getElementById('q'),opts=document.getElementById('opts'),bar=document.getElementById('bar'),stepEl=document.getElementById('step');
+const result=document.getElementById('result'),capture=document.getElementById('capture'),rTitle=document.getElementById('rTitle'),rBody=document.getElementById('rBody'),rBullets=document.getElementById('rBullets');
+const state={i:0,timeline:0,intent:0,complexity:0,support:0};
+function score(i,o){if(i===1)state.timeline+=(o===0?3:o===1?2:o===2?1:0);if(i===2)state.complexity+=o;if(i===3)state.intent+=(o===0?2:1);if(i===8)state.support+=(o<=1?2:1);if(i===11)state.intent+=(o<=1?3:o===2?1:0)}
+function finish(){let persona='Guided Explorer';if(state.intent>=5&&state.timeline>=2)persona='High-Intent Starter';if(state.complexity>=4)persona='Complex Case Planner';
+let body='Kindbody is a strong fit to guide your next decision with a structured plan.';let bullets=['Book a consultation in the next 7 days.','Bring prior labs/records for faster planning.','Request timeline + financing options on your first call.'];
+if(persona==='Complex Case Planner'){body='Your answers suggest a complex-case strategy consult is the best next move.';bullets=['Request second-opinion protocol review.','Prioritize highest-impact treatment sequencing.','Use milestone checkpoints to reduce delay risk.'];}
+if(persona==='Guided Explorer'){body='You are early in the decision phase. Clarity-first planning will reduce uncertainty fastest.';bullets=['Start with baseline diagnostics and timeline mapping.','Get transparent cost ranges before committing.','Use the readiness blueprint before your consult.'];}
+rTitle.textContent='Your Result: '+persona;rBody.textContent=body;rBullets.innerHTML=bullets.map(b=>'<li>'+b+'</li>').join('');result.style.display='block';capture.style.display='block';}
+function render(){
+  if(state.i>=questions.length){stepEl.textContent='Complete';q.textContent='Your personalized recommendation is ready.';opts.innerHTML='';bar.style.width='100%';finish();return;}
+  const item=questions[state.i];
+  stepEl.textContent='Step '+(state.i+1)+' of '+questions.length;
+  bar.style.width=((state.i/questions.length)*100)+'%';
+  q.textContent=item.q;
+  opts.innerHTML=item.o.map(function(o,idx){ return "<button class='opt' type='button' data-i='" + idx + "'>" + o + "</button>"; }).join('');
+  opts.querySelectorAll('button').forEach(function(b){
+    b.addEventListener('click',function(){const idx=parseInt(b.getAttribute('data-i'),10);score(state.i,idx);state.i+=1;render();});
+  });
+}
+render();
+</script>
+</body></html>
